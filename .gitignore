@@ -1,0 +1,34 @@
+# Installers and downloaded binaries
+*.exe
+*.msi
+*.vsix
+
+# Python packages (offline wheelhouse)
+*.whl
+*.tar.gz
+04_Python/Wheelhouse/
+
+# Downloaded packages (fetched later by the scripts)
+04_Python/*
+!04_Python/.gitkeep
+*.zip
+*.7z
+*.nupkg
+*.msu
+*.cab
+*.iso
+
+# Gitea runtime/data
+01_Git/Gitea/data/
+
+# Gitea logs
+01_Git/Gitea/log/
+
+# Gitea configuration/state
+01_Git/Gitea/custom/
+
+# NSSM
+01_Git/Gitea/nssm-2.24/
+
+# Gitea executable
+01_Git/Gitea/gitea-*.exe

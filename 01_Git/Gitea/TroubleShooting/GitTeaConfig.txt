@@ -1,0 +1,50 @@
+Gitea first-time installation values (demo reference)
+Do NOT store real passwords or tokens in this file.
+
+SQL login password: <set in CreateUserForInstall.sql - keep out of Git>
+
+Gitea admin login
+gitea-admin
+gitea-admin@abc.example.com
+PW: <stored in password manager>
+
+C:\SCADA_VM_Packages\01_Git\Gitea\custom\conf\app.ini
+
+Database Settings
+Database Type:  MSSQL
+Host:           127.0.0.1:1433
+Username:       gitea
+Password:       **********
+Database Name:  gitea
+General Settings
+Site Title:         Gitea: Git with a cup of tea
+
+Repository Root:
+C:\SCADA_VM_Packages\01_Git\Gitea\data\gitea-repositories
+
+Git LFS Root Path:
+C:\SCADA_VM_Packages\01_Git\Gitea\data\lfs
+
+Run As Username:
+<windows-service-account>
+
+Server Domain:
+localhost
+
+SSH Server Port:
+22
+
+Gitea HTTP Listen Port:
+3000
+
+Gitea Base URL:
+http://localhost:3000/
+
+Log Path:
+C:\SCADA_VM_Packages\01_Git\Gitea\log
+Other
+Enable Update Checker: OFF
+
+The configuration will be written to:
+
+C:\SCADA_VM_Packages\01_Git\Gitea\custom\conf\app.ini

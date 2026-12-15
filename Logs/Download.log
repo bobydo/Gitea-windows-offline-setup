@@ -1,0 +1,78 @@
+2026-09-21 13:56:42	============================================================
+2026-09-21 13:56:42	SCADA VM Software Download
+2026-09-21 13:56:42	Root: C:\SCADA_VM_Packages
+2026-09-21 13:56:42	============================================================
+2026-09-21 13:56:42	[DOWNLOAD] Gitea
+2026-09-21 13:56:42	           https://dl.gitea.com/gitea/1.27.1/gitea-1.27.1-windows-4.0-amd64.exe
+2026-09-21 13:58:50	[OK] C:\SCADA_VM_Packages\01_Git\Gitea\gitea-1.27.1-windows-4.0-amd64.exe
+2026-09-21 13:58:50	[DOWNLOAD] Git for Windows
+2026-09-21 13:58:50	           https://github.com/git-for-windows/git/releases/latest/download/Git-64-bit.exe
+2026-09-21 13:58:51	[FAIL] Git for Windows - The request was aborted: The connection was closed unexpectedly.
+2026-09-21 13:58:51	[MANUAL] Git Extensions
+2026-09-21 13:58:51	         https://gitextensions.github.io/
+2026-09-21 13:58:51	[MANUAL] Visual Studio Code
+2026-09-21 13:58:51	         https://code.visualstudio.com/Download
+2026-09-21 13:58:51	[VSIX] C# Dev Kit
+2026-09-21 13:58:51	       Download VSIX manually from:
+2026-09-21 13:58:51	       https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit
+2026-09-21 13:58:51	[VSIX] C#
+2026-09-21 13:58:52	       Download VSIX manually from:
+2026-09-21 13:58:52	       https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp
+2026-09-21 13:58:52	[VSIX] .NET Install Tool
+2026-09-21 13:58:52	       Download VSIX manually from:
+2026-09-21 13:58:52	       https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-runtime
+2026-09-21 13:58:52	[VSIX] Python
+2026-09-21 13:58:52	       Download VSIX manually from:
+2026-09-21 13:58:52	       https://marketplace.visualstudio.com/items?itemName=ms-python.python
+2026-09-21 13:58:52	[VSIX] Pylance
+2026-09-21 13:58:52	       Download VSIX manually from:
+2026-09-21 13:58:52	       https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance
+2026-09-21 13:58:52	[VSIX] Python Debugger
+2026-09-21 13:58:52	       Download VSIX manually from:
+2026-09-21 13:58:52	       https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy
+2026-09-21 13:58:52	[VSIX] PowerShell
+2026-09-21 13:58:52	       Download VSIX manually from:
+2026-09-21 13:58:52	       https://marketplace.visualstudio.com/items?itemName=ms-vscode.powershell
+2026-09-21 13:58:52	[VSIX] MSSQL
+2026-09-21 13:58:52	       Download VSIX manually from:
+2026-09-21 13:58:52	       https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql
+2026-09-21 13:58:52	[VSIX] GitLens
+2026-09-21 13:58:52	       Download VSIX manually from:
+2026-09-21 13:58:53	       https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens
+2026-09-21 13:58:53	[VSIX] Git Graph
+2026-09-21 13:58:53	       Download VSIX manually from:
+2026-09-21 13:58:53	       https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph
+2026-09-21 13:58:53	[VSIX] YAML
+2026-09-21 13:58:53	       Download VSIX manually from:
+2026-09-21 13:58:53	       https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml
+2026-09-21 13:58:53	[VSIX] XML
+2026-09-21 13:58:53	       Download VSIX manually from:
+2026-09-21 13:58:53	       https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml
+2026-09-21 13:58:53	[MANUAL] .NET SDK
+2026-09-21 13:58:53	         https://dotnet.microsoft.com/download
+2026-09-21 13:58:53	[MANUAL] NuGet
+2026-09-21 13:58:53	         https://www.nuget.org/downloads
+2026-09-21 13:58:53	[PREP] .NET NuGet Local Feed - handled by package-specific preparation script.
+2026-09-21 13:58:53	[MANUAL] Python
+2026-09-21 13:58:53	         https://www.python.org/downloads/windows/
+2026-09-21 13:58:53	[PREP] Python Requirements - handled by package-specific preparation script.
+2026-09-21 13:58:53	[MANUAL] PowerShell 7
+2026-09-21 13:58:53	         https://learn.microsoft.com/powershell/scripting/install/installing-powershell-on-windows
+2026-09-21 13:58:53	[PREP] PowerShell Modules - handled by package-specific preparation script.
+2026-09-21 13:58:53	       Reference: https://www.powershellgallery.com/
+2026-09-21 13:58:54	[MANUAL] SQL Server Management Studio
+2026-09-21 13:58:54	         https://learn.microsoft.com/ssms/install/install
+2026-09-21 13:58:54	[MANUAL] SqlCmd
+2026-09-21 13:58:54	         https://learn.microsoft.com/sql/tools/sqlcmd/sqlcmd-download-install
+2026-09-21 13:58:54	[PREP] Playwright - handled by package-specific preparation script.
+2026-09-21 13:58:54	       Reference: https://playwright.dev/docs/intro
+2026-09-21 13:58:54	[PREP] Robot Framework - handled by package-specific preparation script.
+2026-09-21 13:58:54	       Reference: https://robotframework.org/
+2026-09-21 13:58:54	[DOWNLOAD] Node.js
+2026-09-21 13:58:54	           https://nodejs.org/dist/v24.21.0/node-v24.21.0-x64.msi
+2026-09-21 13:59:25	[OK] C:\SCADA_VM_Packages\08_Other\NodeJS\node-v24.21.0-x64.msi
+2026-09-21 13:59:25	[PREP] npm Offline Cache - handled by package-specific preparation script.
+2026-09-21 13:59:25	
+2026-09-21 13:59:25	Download process completed.
+2026-09-21 13:59:25	Checksum file: C:\SCADA_VM_Packages\99_Checksums\SHA256SUMS.csv
+2026-09-21 13:59:25	Log file:      C:\SCADA_VM_Packages\Logs\Download.log

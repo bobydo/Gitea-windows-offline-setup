@@ -1,0 +1,292 @@
+[
+  {
+    "Name": "Gitea",
+    "Category": "Git",
+    "Folder": "01_Git\\Gitea",
+    "Enabled": true,
+    "DownloadMode": "Direct",
+    "DownloadUrl": "https://dl.gitea.com/gitea/1.27.1/gitea-1.27.1-windows-4.0-amd64.exe",
+    "FileName": "gitea-1.27.1-windows-4.0-amd64.exe",
+    "Notes": "Windows x64 binary. Verify offline operation."
+  },
+  {
+    "Name": "Git for Windows",
+    "Category": "Git",
+    "Folder": "01_Git\\Git",
+    "Enabled": true,
+    "DownloadMode": "Direct",
+    "DownloadUrl": "https://github.com/git-for-windows/git/releases/download/v2.55.0.windows.5/Git-2.55.0.5-64-bit.exe",
+    "FileName": "Git-64-bit.exe",
+    "Notes": "Official Git for Windows x64 installer."
+  },
+  {
+    "Name": "Git Extensions",
+    "Category": "Git",
+    "Folder": "01_Git\\GitExtensions",
+    "Enabled": true,
+    "DownloadMode": "Direct",
+    "DownloadUrl": "https://github.com/gitextensions/gitextensions/releases/download/v7.2.1/GitExtensions-x64-7.2.1.7-0aea2d6df.msi",
+    "FileName": "",
+    "Notes": "Download the Windows installer from the official site. Requires Git."
+  },
+  {
+    "Name": "Visual Studio Code",
+    "Category": "Development",
+    "Folder": "02_VSCode",
+    "Enabled": true,
+    "DownloadMode": "Direct",
+    "DownloadUrl": "https://code.visualstudio.com/Download?_exp_download=fb315fc982#",
+    "FileName": "",
+    "Notes": "Download Windows x64 installer."
+  },
+  {
+    "Name": "C# Dev Kit",
+    "Category": "VSCode Extension",
+    "Folder": "02_VSCode\\Extensions",
+    "Enabled": true,
+    "DownloadMode": "VSIX-Manual",
+    "DownloadUrl": "https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit",
+    "FileName": "",
+    "Notes": "Download VSIX on laptop. Test offline."
+  },
+  {
+    "Name": "C#",
+    "Category": "VSCode Extension",
+    "Folder": "02_VSCode\\Extensions",
+    "Enabled": true,
+    "DownloadMode": "VSIX-Manual",
+    "DownloadUrl": "https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp",
+    "FileName": "",
+    "Notes": "Download VSIX."
+  },
+  {
+    "Name": ".NET Install Tool",
+    "Category": "VSCode Extension",
+    "Folder": "02_VSCode\\Extensions",
+    "Enabled": true,
+    "DownloadMode": "VSIX-Manual",
+    "DownloadUrl": "https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.vscode-dotnet-runtime",
+    "FileName": "",
+    "Notes": "Download VSIX. Avoid automatic online runtime acquisition on VM."
+  },
+  {
+    "Name": "Python",
+    "Category": "VSCode Extension",
+    "Folder": "02_VSCode\\Extensions",
+    "Enabled": true,
+    "DownloadMode": "VSIX-Manual",
+    "DownloadUrl": "https://marketplace.visualstudio.com/items?itemName=ms-python.python",
+    "FileName": "",
+    "Notes": "Download VSIX."
+  },
+  {
+    "Name": "Pylance",
+    "Category": "VSCode Extension",
+    "Folder": "02_VSCode\\Extensions",
+    "Enabled": true,
+    "DownloadMode": "VSIX-Manual",
+    "DownloadUrl": "https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance",
+    "FileName": "",
+    "Notes": "Download VSIX."
+  },
+  {
+    "Name": "Python Debugger",
+    "Category": "VSCode Extension",
+    "Folder": "02_VSCode\\Extensions",
+    "Enabled": true,
+    "DownloadMode": "VSIX-Manual",
+    "DownloadUrl": "https://marketplace.visualstudio.com/items?itemName=ms-python.debugpy",
+    "FileName": "",
+    "Notes": "Download VSIX."
+  },
+  {
+    "Name": "PowerShell",
+    "Category": "VSCode Extension",
+    "Folder": "02_VSCode\\Extensions",
+    "Enabled": true,
+    "DownloadMode": "VSIX-Manual",
+    "DownloadUrl": "https://marketplace.visualstudio.com/items?itemName=ms-vscode.powershell",
+    "FileName": "",
+    "Notes": "Download VSIX."
+  },
+  {
+    "Name": "MSSQL",
+    "Category": "VSCode Extension",
+    "Folder": "02_VSCode\\Extensions",
+    "Enabled": true,
+    "DownloadMode": "VSIX-Manual",
+    "DownloadUrl": "https://marketplace.visualstudio.com/items?itemName=ms-mssql.mssql",
+    "FileName": "",
+    "Notes": "Prefer the official offline VSIX release with bundled SqlToolsService."
+  },
+  {
+    "Name": "GitLens",
+    "Category": "VSCode Extension",
+    "Folder": "02_VSCode\\Extensions",
+    "Enabled": true,
+    "DownloadMode": "VSIX-Manual",
+    "DownloadUrl": "https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens",
+    "FileName": "",
+    "Notes": "Download VSIX."
+  },
+  {
+    "Name": "Git Graph",
+    "Category": "VSCode Extension",
+    "Folder": "02_VSCode\\Extensions",
+    "Enabled": true,
+    "DownloadMode": "VSIX-Manual",
+    "DownloadUrl": "https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph",
+    "FileName": "",
+    "Notes": "Download VSIX."
+  },
+  {
+    "Name": "YAML",
+    "Category": "VSCode Extension",
+    "Folder": "02_VSCode\\Extensions",
+    "Enabled": true,
+    "DownloadMode": "VSIX-Manual",
+    "DownloadUrl": "https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml",
+    "FileName": "",
+    "Notes": "Download VSIX."
+  },
+  {
+    "Name": "XML",
+    "Category": "VSCode Extension",
+    "Folder": "02_VSCode\\Extensions",
+    "Enabled": true,
+    "DownloadMode": "VSIX-Manual",
+    "DownloadUrl": "https://marketplace.visualstudio.com/items?itemName=redhat.vscode-xml",
+    "FileName": "",
+    "Notes": "Download VSIX."
+  },
+  {
+    "Name": ".NET SDK",
+    "Category": "Development",
+    "Folder": "03_DotNet",
+    "Enabled": true,
+    "DownloadMode": "Page",
+    "DownloadUrl": "https://dotnet.microsoft.com/download",
+    "FileName": "",
+    "Notes": "Choose exact SDK version required by the project/VM."
+  },
+  {
+    "Name": "NuGet",
+    "Category": ".NET Packages",
+    "Folder": "03_DotNet\\NuGet",
+    "Enabled": true,
+    "DownloadMode": "Page",
+    "DownloadUrl": "https://www.nuget.org/downloads",
+    "FileName": "",
+    "Notes": "Package tooling / reference."
+  },
+  {
+    "Name": ".NET NuGet Local Feed",
+    "Category": ".NET Packages",
+    "Folder": "03_DotNet\\NuGet\\LocalFeed",
+    "Enabled": true,
+    "DownloadMode": "Preparation",
+    "DownloadUrl": "",
+    "FileName": "",
+    "Notes": "Populate from project package references and transitive dependencies."
+  },
+  {
+    "Name": "Python",
+    "Category": "Development",
+    "Folder": "04_Python",
+    "Enabled": true,
+    "DownloadMode": "Page",
+    "DownloadUrl": "https://www.python.org/downloads/windows/",
+    "FileName": "",
+    "Notes": "Windows x64 installer."
+  },
+  {
+    "Name": "Python Requirements",
+    "Category": "Python Packages",
+    "Folder": "04_Python\\Wheelhouse",
+    "Enabled": true,
+    "DownloadMode": "Preparation",
+    "DownloadUrl": "",
+    "FileName": "",
+    "Notes": "Use requirements.txt + pip download to collect all dependencies."
+  },
+  {
+    "Name": "PowerShell 7",
+    "Category": "Development",
+    "Folder": "05_PowerShell",
+    "Enabled": true,
+    "DownloadMode": "Page",
+    "DownloadUrl": "https://learn.microsoft.com/powershell/scripting/install/installing-powershell-on-windows",
+    "FileName": "",
+    "Notes": "Optional; Windows PowerShell 5.1 is built into Windows."
+  },
+  {
+    "Name": "PowerShell Modules",
+    "Category": "PowerShell Packages",
+    "Folder": "05_PowerShell\\Modules",
+    "Enabled": true,
+    "DownloadMode": "Preparation",
+    "DownloadUrl": "https://www.powershellgallery.com/",
+    "FileName": "",
+    "Notes": "Collect required modules and dependencies for offline installation."
+  },
+  {
+    "Name": "SQL Server Management Studio",
+    "Category": "SQL",
+    "Folder": "06_SQL",
+    "Enabled": true,
+    "DownloadMode": "Page",
+    "DownloadUrl": "https://learn.microsoft.com/ssms/install/install",
+    "FileName": "",
+    "Notes": "Verify current offline installer procedure before VM installation."
+  },
+  {
+    "Name": "SqlCmd",
+    "Category": "SQL",
+    "Folder": "06_SQL",
+    "Enabled": true,
+    "DownloadMode": "Page",
+    "DownloadUrl": "https://learn.microsoft.com/sql/tools/sqlcmd/sqlcmd-download-install",
+    "FileName": "",
+    "Notes": "SQL command-line utility."
+  },
+  {
+    "Name": "Playwright",
+    "Category": "Testing",
+    "Folder": "07_Testing\\Playwright",
+    "Enabled": true,
+    "DownloadMode": "Preparation",
+    "DownloadUrl": "https://playwright.dev/docs/intro",
+    "FileName": "",
+    "Notes": "Prepare npm package and browser binaries for offline use."
+  },
+  {
+    "Name": "Robot Framework",
+    "Category": "Testing",
+    "Folder": "07_Testing\\RobotFramework",
+    "Enabled": true,
+    "DownloadMode": "Preparation",
+    "DownloadUrl": "https://robotframework.org/",
+    "FileName": "",
+    "Notes": "Prepare Python wheels and dependencies."
+  },
+  {
+    "Name": "Node.js",
+    "Category": "Development",
+    "Folder": "08_Other\\NodeJS",
+    "Enabled": true,
+    "DownloadMode": "Direct",
+    "DownloadUrl": "https://nodejs.org/dist/v24.21.0/node-v24.21.0-x64.msi",
+    "FileName": "node-v24.21.0-x64.msi",
+    "Notes": "Current Node.js LTS at time of plan creation."
+  },
+  {
+    "Name": "npm Offline Cache",
+    "Category": "Node Packages",
+    "Folder": "08_Other\\npm\\Cache",
+    "Enabled": true,
+    "DownloadMode": "Preparation",
+    "DownloadUrl": "",
+    "FileName": "",
+    "Notes": "Populate from project package-lock.json; verify npm ci --offline."
+  }
+]

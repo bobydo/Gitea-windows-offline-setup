@@ -1,0 +1,84 @@
+2026-09-21 14:46:38	============================================================
+2026-09-21 14:46:38	Python Offline Package Preparation
+2026-09-21 14:46:38	Root: C:\SCADA_VM_Packages
+2026-09-21 14:46:38	============================================================
+2026-09-21 14:46:38	[OK] Python found: C:\Users\<user>\AppData\Local\Programs\Python\Python313\python.exe
+2026-09-21 14:46:38	[INFO] Python 3.13.14
+2026-09-21 14:46:39	[OK] pip 26.1.2 from C:\Users\<user>\AppData\Local\Programs\Python\Python313\Lib\site-packages\pip (python 3.13) 
+2026-09-21 14:46:39	[CREATED] C:\SCADA_VM_Packages\04_Python\requirements.txt
+2026-09-21 14:46:39	Add the required packages to requirements.txt and run again.
+2026-09-21 14:49:04	============================================================
+2026-09-21 14:49:04	Python Offline Package Preparation
+2026-09-21 14:49:04	Root: C:\SCADA_VM_Packages
+2026-09-21 14:49:04	============================================================
+2026-09-21 14:49:04	[OK] Python found: C:\Users\<user>\AppData\Local\Programs\Python\Python313\python.exe
+2026-09-21 14:49:04	[INFO] Python 3.13.14
+2026-09-21 14:49:05	[OK] pip 26.1.2 from C:\Users\<user>\AppData\Local\Programs\Python\Python313\Lib\site-packages\pip (python 3.13) 
+2026-09-21 14:49:05	[OK] requirements.txt contains 6 package entries.
+2026-09-21 14:49:05	
+2026-09-21 14:49:05	Checking pip...
+2026-09-21 14:49:10	
+2026-09-21 14:49:10	Downloading Python packages and dependencies...
+2026-09-21 14:49:10	Destination: C:\SCADA_VM_Packages\04_Python\Wheelhouse
+2026-09-21 14:49:15	[OK] Package download completed.
+2026-09-21 14:49:15	
+2026-09-21 14:49:15	Creating SHA256 manifest...
+2026-09-21 14:49:16	[OK] 13 package files recorded.
+2026-09-21 14:49:16	Manifest: C:\SCADA_VM_Packages\04_Python\Python-Package-Manifest.csv
+2026-09-21 14:49:16	
+2026-09-21 14:49:16	============================================================
+2026-09-21 14:49:16	Offline installation test
+2026-09-21 14:49:16	============================================================
+2026-09-21 14:49:16	[TEST] Creating temporary virtual environment...
+2026-09-21 14:49:21	[TEST] Installing from Wheelhouse with --no-index...
+2026-09-21 14:49:43	[PASS] Offline installation test succeeded.
+2026-09-21 14:49:43	[OK] Installed package list: C:\SCADA_VM_Packages\04_Python\Offline-Test-Installed-Packages.txt
+2026-09-21 14:49:43	
+2026-09-21 14:49:43	============================================================
+2026-09-21 14:49:43	PYTHON OFFLINE PACKAGE PREPARATION PASSED
+2026-09-21 14:49:43	============================================================
+2026-09-21 14:49:43	Wheelhouse: C:\SCADA_VM_Packages\04_Python\Wheelhouse
+2026-09-21 14:49:43	Manifest:   C:\SCADA_VM_Packages\04_Python\Python-Package-Manifest.csv
+2026-09-21 14:49:43	Test:       C:\SCADA_VM_Packages\04_Python\Offline-Test
+2026-09-21 14:49:43	Log:        C:\SCADA_VM_Packages\Logs\Python-Preparation.log
+2026-09-21 14:49:43	
+2026-09-21 14:49:43	IMPORTANT: For the strongest offline test, disconnect the
+2026-09-21 14:49:43	laptop from the Internet and run this script again.
+2026-09-21 14:50:13	============================================================
+2026-09-21 14:50:13	Python Offline Package Preparation
+2026-09-21 14:50:13	Root: C:\SCADA_VM_Packages
+2026-09-21 14:50:13	============================================================
+2026-09-21 14:50:13	[OK] Python found: C:\Users\<user>\AppData\Local\Programs\Python\Python313\python.exe
+2026-09-21 14:50:14	[INFO] Python 3.13.14
+2026-09-21 14:50:14	[OK] pip 26.2.1 from C:\Users\<user>\AppData\Local\Programs\Python\Python313\Lib\site-packages\pip (python 3.13) 
+2026-09-21 14:50:14	[OK] requirements.txt contains 8 package entries.
+2026-09-21 14:50:14	
+2026-09-21 14:50:14	Checking pip...
+2026-09-21 14:50:15	
+2026-09-21 14:50:15	Downloading Python packages and dependencies...
+2026-09-21 14:50:15	Destination: C:\SCADA_VM_Packages\04_Python\Wheelhouse
+2026-09-21 14:50:18	[OK] Package download completed.
+2026-09-21 14:50:18	
+2026-09-21 14:50:18	Creating SHA256 manifest...
+2026-09-21 14:50:18	[OK] 15 package files recorded.
+2026-09-21 14:50:18	Manifest: C:\SCADA_VM_Packages\04_Python\Python-Package-Manifest.csv
+2026-09-21 14:50:18	
+2026-09-21 14:50:18	============================================================
+2026-09-21 14:50:18	Offline installation test
+2026-09-21 14:50:18	============================================================
+2026-09-21 14:50:18	[CLEANUP] Removing previous test environment...
+2026-09-21 14:50:21	[TEST] Creating temporary virtual environment...
+2026-09-21 14:50:27	[TEST] Installing from Wheelhouse with --no-index...
+2026-09-21 14:50:50	[PASS] Offline installation test succeeded.
+2026-09-21 14:50:51	[OK] Installed package list: C:\SCADA_VM_Packages\04_Python\Offline-Test-Installed-Packages.txt
+2026-09-21 14:50:51	
+2026-09-21 14:50:51	============================================================
+2026-09-21 14:50:51	PYTHON OFFLINE PACKAGE PREPARATION PASSED
+2026-09-21 14:50:51	============================================================
+2026-09-21 14:50:51	Wheelhouse: C:\SCADA_VM_Packages\04_Python\Wheelhouse
+2026-09-21 14:50:51	Manifest:   C:\SCADA_VM_Packages\04_Python\Python-Package-Manifest.csv
+2026-09-21 14:50:51	Test:       C:\SCADA_VM_Packages\04_Python\Offline-Test
+2026-09-21 14:50:51	Log:        C:\SCADA_VM_Packages\Logs\Python-Preparation.log
+2026-09-21 14:50:51	
+2026-09-21 14:50:51	IMPORTANT: For the strongest offline test, disconnect the
+2026-09-21 14:50:51	laptop from the Internet and run this script again.
